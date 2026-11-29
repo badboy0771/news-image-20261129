@@ -7,6 +7,7 @@
 A one-page newspaper front page summing up the world's news of
 **Sunday, 29 November 2026**, built for the make.fun competition
 `news-image-20261129` ("Sum up 29 November's world news in one image").
+Bounty page: https://make.fun/bounty/news-image-20261129
 
 ## The image
 
