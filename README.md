@@ -1,3 +1,7 @@
+[![news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/competitions/news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/badboy0771/news-image-20261129/rank.svg)](https://make.fun/competitions/news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/badboy0771/news-image-20261129/reward.svg)](https://make.fun/competitions/news-image-20261129)
+
 # The World in One Page — Sunday, 29 November 2026
 
 A one-page newspaper front page summing up the world's news of
